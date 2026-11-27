@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TruePrice Audit — Black Friday 2026 deals, audited</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/">TruePrice Audit</a>
+    <span class="brand-stamp">Audited 28 Nov 2026</span>
+    <p class="tagline">Black Friday &amp; Cyber Monday 2026 &middot; every price read today, at its store or in a named deals roundup</p>
+  </div>
+  <nav class="views" aria-label="Views">
+    <a class="view-tab" href="#/" data-view="deals">All Deals</a>
+    <a class="view-tab" href="#/top10" data-view="top10">Top 10 True Lows</a>
+    <a class="view-tab" href="#/compare" data-view="compare">Compare Matrix</a>
+    <a class="view-tab" href="#/shortlist" data-view="shortlist">Shortlist <span id="shortlist-count" class="tab-count">(0)</span></a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" aria-label="What this is">
+    <p class="hero-kicker">Independent price audit &middot; Black Friday 2026</p>
+    <h1>Real deals. Audited, not advertised.</h1>
+    <p class="hero-copy">Every price below was read on Saturday 28 November 2026 at its store or in a deals source that names the store. Each deal carries a score out of 100, an honest verdict, and the other stores' prices for the same product.</p>
+  </section>
+
+  <section class="stats" aria-label="Audit summary">
+    <div class="stat"><strong id="stat-deals">&ndash;</strong><span>verified deals</span></div>
+    <div class="stat"><strong id="stat-lows">&ndash;</strong><span>all-time lows</span></div>
+    <div class="stat"><strong id="stat-avg">&ndash;</strong><span>avg discount</span></div>
+    <div class="stat"><strong id="stat-saving">&ndash;</strong><span>total savings</span></div>
+    <div class="stat"><strong id="stat-stores">&ndash;</strong><span>stores audited</span></div>
+    <div class="stat"><strong id="stat-flagged">&ndash;</strong><span>routine / inflated flagged</span></div>
+  </section>
+
+  <section class="top10-bar" aria-label="Buy the top 10">
+    <p id="top10-line"><strong>Buy the Top 10:</strong> total and saving are calculated from the audited deals below.</p>
+  </section>
+
+  <section class="controls" aria-label="Search and filters">
+    <div class="controls-top">
+      <input id="search" type="search" placeholder="Search deals — try &quot;airpods&quot;, &quot;OLED&quot; or &quot;Dyson&quot;" aria-label="Search deals">
+      <select id="store-filter" aria-label="Store"></select>
+      <select id="tier-filter" aria-label="Discount"></select>
+      <select id="sort" aria-label="Sort"></select>
+    </div>
+    <div id="verdict-pills" class="pills" aria-label="Filter by verdict"></div>
+    <div id="category-chips" class="chips" aria-label="Filter by category"></div>
+  </section>
+
+  <section id="deals-section" aria-label="All deals">
+    <h2>All deals <span id="count" class="count"></span></h2>
+    <div id="deals" class="grid"></div>
+  </section>
+
+  <section id="top10-section" aria-label="Top 10 true lows">
+    <h2>Top 10 true lows &mdash; the ranked leaderboard</h2>
+    <p class="section-note">Ranked by deal score: verdict first, then dollars saved, then discount. The &ldquo;was&rdquo; is audited on every row.</p>
+    <div class="table-wrap">
+      <table id="top10-table">
+        <thead>
+          <tr><th>#</th><th>Product</th><th>Sale</th><th>Usual</th><th>You save</th><th>Score</th><th>Verdict</th></tr>
+        </thead>
+        <tbody id="top10-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="compare-section" aria-label="Compare matrix">
+    <h2>Compare Matrix &mdash; the same product at two or three stores</h2>
+    <p class="section-note">Every price below was read today at the store named. The cheapest store for each product is marked; the gap is what switching stores saves.</p>
+    <div id="comparisons" class="comparisons"></div>
+  </section>
+
+  <section id="shortlist-section" aria-label="Shortlist">
+    <h2>Your Shortlist</h2>
+    <p class="section-note">Star any deal to keep it here. The shortlist lives in this browser only — nothing is sent anywhere.</p>
+    <div id="shortlist" class="grid"></div>
+  </section>
+</main>
+
+<footer>
+  <p id="footer-note">TruePrice Audit lists Black Friday and Cyber Monday 2026 deals checked on 28 Nov 2026. Each card names its store and its source, and says whether the price is an all-time low, a strong deal, good value, a routine sale, or an inflated &ldquo;was&rdquo;. Prices and stock change fast during the sale — always confirm the price at the store before you buy.</p>
+</footer>
+</body>
+</html>
